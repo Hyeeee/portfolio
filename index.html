@@ -2845,7 +2845,7 @@ const PROJECTS = [
   vsum:"I wanted to take a clock apart into its pieces, hours, minutes and seconds, and turn it into an interactive tool where you can change the perspective and the mode. I built it with p5.js and Claude for a creative coding class at SVA.",
   intro:"Orbit Clock reimagines time as a moving sculpture. Hours, minutes, and seconds rotate on separate rings, arranged in an orbital structure with the current time aligned at the front. Drag to explore it from different angles, flatten it into a dial, or travel across time zones as the theme shifts between day and night.",
   problem:"",hl:[],stats:null,imgs:[]},
- {slug:"homepage",title:"Homepage",client:"The VC",group:"vc",disc:"Product Design",year:"2024",time:"Mar – May 2024",role:"Product Designer",methods:"UX Research, Prototyping, Testing",
+ {slug:"homepage",live:"https://marin-thevc-prototype.netlify.app/?v=5#home",title:"Homepage",client:"The VC",group:"vc",disc:"Product Design",year:"2024",time:"Mar – May 2024",role:"Product Designer",methods:"UX Research, Prototyping, Testing",
   sum:"A modular homepage that recommends key content based on user behavior and interest tags.",
   vsum:"I redesigned the homepage of The VC, a startup intelligence platform in South Korea, simplifying an overwhelming layout so users could reach profiles, investment data and trends faster.",
   intro:"I redesigned the homepage of The VC, a startup and venture capital intelligence platform in South Korea. Many users were dropping off early due to overwhelming layouts and unclear navigation. I simplified the structure, surfaced key content faster, and guided users more smoothly across profiles, investment data, and trend insights.",
@@ -3419,7 +3419,7 @@ function hpCase(p){
     ["Suggest profiles from browsing","After a mobility startup, suggest similar firms with shared backers or deals, so exploring doesn’t need search."],
     ["Use small prompts to keep users moving","Hints like “Others viewed this” near quiet sections to reduce drop-off without getting in the way."]];
   return `<div class="cs hp">
-    <div class="s-head">${csK(p.client,p.time)}<h1 id="s-title" class="rise">${p.title}</h1>
+    <div class="s-head">${csK(p.client,p.time)}<h1 id="s-title" class="rise">${p.live?`<a class="s-live" href="${p.live}" target="_blank" rel="noopener" aria-label="Open ${p.title}">${p.title}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></a>`:p.title}</h1>
       <dl class="meta rise"><div><dt>Timeline</dt><dd>${p.time}</dd></div><div><dt>Role</dt><dd>${p.role}</dd></div><div><dt>Methods</dt><dd>${p.methods}</dd></div></dl>
       <p class="lead rise">${p.intro}</p></div>
     <figure class="pn pn-cover hp-cv rise"><img class="cz-img" src="${isDark()?HP+"hp-cover-v2-d.jpg":HP+"hp-cover-v2.jpg"}" data-l="${HP}hp-cover-v2.jpg" data-d="${HP}hp-cover-v2-d.jpg" alt="Redesigned The VC homepage on a laptop"></figure>
@@ -3675,7 +3675,7 @@ clock:{live:"https://hyeeee.github.io/clock/",sec:[
    ["Let people add cities","A search to add any city to the row, and remember it next time."],
    ["Show the sun","A subtle hint of sunrise and sunset on each city, not just day or night."],
    ["Sound","A soft tick when the seconds ring clicks forward, for people who want it."]]}]}]},
-grants:{sec:[
+grants:{live:"https://marin-thevc-prototype.netlify.app/?v=5#grants/explore",sec:[
  {k:"Project background",h:"Grants were scattered and hard to manage",b:"Startups in Korea rely heavily on government grants, but finding and managing them was frustrating. Information was spread across sources, search and filters didn’t work well, and saving or applying was hard. It was clear we needed a simpler, centralized place.",
   blocks:[{t:"table",h:"How users applied for grants",head:["","Awareness","Exploration","Saving","Application"],rows:[
    ["User action","Explore grants from government and private sectors","Browse public and private sites to view grant lists","Save or bookmark interesting grants into a personal list","Download the notice, prepare documents, submit"],
